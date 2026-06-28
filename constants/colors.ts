@@ -1,0 +1,15 @@
+export const C = {
+  bg: '#0a0a18',
+  card: '#15132E',
+  input: '#0F0E22',
+  border: 'rgba(255,255,255,0.1)',
+  borderLight: 'rgba(255,255,255,0.15)',
+  purple: '#7F77DD',
+  purpleLight: 'rgba(143, 134, 255, 0.15)',
+  purpleDark: '#C9BFFF',
+  text: '#f2f0ff',
+  gray400: '#9ca3af',
+  gray500: '#6b7280',
+  green: '#34D399',
+  red: '#f87171',
+} as const;

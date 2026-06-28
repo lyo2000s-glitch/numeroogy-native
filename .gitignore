@@ -1,0 +1,9 @@
+node_modules/
+.expo/
+ios/
+android/
+*.orig.*
+web-build/
+.env
+.env.local
+dist/
